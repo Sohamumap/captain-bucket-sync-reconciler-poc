@@ -1,0 +1,12 @@
+{"listing": {
+  "docs/handbook.pdf": {"etag": "a1", "size": 2400000},
+  "docs/pricing-2026.pdf": {"etag": "b7", "size": 800000},
+  "docs/onboarding.md": {"etag": "c3", "size": 12000},
+  "docs/legal/nda-template.docx": {"etag": "d2", "size": 90000},
+  "media/launch-video.mp4": {"etag": "e9", "size": 420000000},
+  "tmp/export-123.csv": {"etag": "f1", "size": 5000}},
+ "index": {
+  "docs/handbook.pdf": {"etag": "a1", "chunks": 120},
+  "docs/pricing-2025.pdf": {"etag": "b2", "chunks": 30},
+  "docs/onboarding.md": {"etag": "c1", "chunks": 6},
+  "tmp/export-099.csv": {"etag": "x0", "chunks": 2}}}
